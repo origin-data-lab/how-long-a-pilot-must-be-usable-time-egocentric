@@ -1,0 +1,40 @@
+{
+  "note": 33,
+  "claims": [
+    {
+      "id": "C1",
+      "claim": "bare-hand pilots, middle 90%: 10 min 23–67%, 30 min 34–62%, 1 h 42–60%, 2 h 46–55%, 4 h 47–54%, 8 h 50–53% (full 51.3%)",
+      "status": "Measured",
+      "evidence": [
+        "assets/tables/pilot_window_ranges.csv"
+      ]
+    },
+    {
+      "id": "C2",
+      "claim": "share within ±5 pp: 34/49/69/88/98/100% for 10 min to 8 h",
+      "status": "Measured",
+      "evidence": [
+        "assets/tables/pilot_window_ranges.csv"
+      ]
+    },
+    {
+      "id": "C3",
+      "claim": "correct ranking bare > cotton 99.5% at 30 min; cotton > nitrile 97% at 1 h, 100% at 2 h",
+      "status": "Measured",
+      "evidence": [
+        "assets/tables/pilot_condition_ordering.csv"
+      ]
+    }
+  ],
+  "inputs": {
+    "environment": {
+      "python": "3.13",
+      "numpy": "2.x",
+      "pandas": "2.x",
+      "matplotlib": "3.x",
+      "os": "Linux x86_64 (CPU only)",
+      "analysis_date": "2026-11-28"
+    },
+    "recording": "143,675 checked seconds, 19 working days 2026-11-01..25, one produce-portioning site, R8 stereo+IMU unit CCC4B2D9B5EA; per-second tables in Field Notes #30 and #32"
+  }
+}

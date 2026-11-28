@@ -1,0 +1,9 @@
+pilot_length,higher,lower,prob_correct_order_pct
+10 min,bare hands,cotton gloves,93.9
+10 min,cotton gloves,black nitrile,92.1
+30 min,bare hands,cotton gloves,99.5
+30 min,cotton gloves,black nitrile,91.5
+1 h,bare hands,cotton gloves,100.0
+1 h,cotton gloves,black nitrile,96.8
+2 h,bare hands,cotton gloves,100.0
+2 h,cotton gloves,black nitrile,100.0
